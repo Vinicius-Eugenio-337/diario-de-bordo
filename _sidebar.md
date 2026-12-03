@@ -8,6 +8,7 @@
   - [Planejamento Inicial](blog/2026-09-23-planejamento-inicial.md)
   - [Andamento_das_Atividades](blog/2026-10-28-andamento-atividades.md)
   - [Evolução e Desafios](blog/2026-11-18-evolucao-desafios.md)
+  - [Conclusão](blog/2026-12-02-conclusao.md)
 <!--
 Toda vez que você criar uma entrada nova em blog/ (5x no semestre, uma por
 fase), adicione uma linha aqui embaixo do item "Minhas entradas", apontando
